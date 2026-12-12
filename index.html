@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A little surprise for you 🎀</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="fx" aria-hidden="true"></div>
+
+<!-- PAGE 1: Welcome -->
+<section class="page active" id="welcome">
+  <div class="card center">
+    <h1 data-text="greeting"></h1>
+    <p data-text="subtitle"></p>
+    <button class="btn" id="nextBtn">Next</button>
+  </div>
+</section>
+
+<!-- PAGE 2: Password gate -->
+<section class="page" id="gate">
+  <div class="card center" id="gateCard">
+    <h2>Before entering, prove you know yourself! 😉</h2>
+    <p>Enter your birthday date to unlock your surprise.</p>
+    <input id="pw" type="text" inputmode="numeric" placeholder="Your birthday" autocomplete="off" aria-label="Birthday">
+    <p class="msg" id="pwMsg" aria-live="polite"></p>
+    <button class="btn" id="unlockBtn">Unlock 🔓</button>
+    <button class="link" id="backBtn">← Back</button>
+  </div>
+</section>
+
+<!-- PAGE 3: Main experience -->
+<main class="page" id="inside">
+  <header class="hero">
+    <h1 data-text="insideTitle"></h1>
+    <p class="lead" data-text="intro"></p>
+    <a href="#gallery" class="btn">See your memories ↓</a>
+  </header>
+
+  <section id="gallery">
+    <h2>Little You, Big Smile</h2>
+    <p class="sub">Hover or tap a photo to straighten it.</p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <div id="sections"></div>
+
+  <section id="finale">
+    <h2>Make a wish…</h2>
+    <div class="cake" aria-label="Birthday cake">
+      <div class="flame"></div><div class="flame f2"></div><div class="flame f3"></div>
+      <div class="candles"><i></i><i></i><i></i></div>
+      <div class="tier t1"></div><div class="tier t2"></div><div class="plate"></div>
+    </div>
+    <p class="wish" id="wish"></p>
+    <p class="lead" data-text="finalMessage"></p>
+    <button class="btn" id="lastBtn">One Last Surprise ❤️</button>
+    <div class="secret" id="secret"><p data-text="secretMessage"></p></div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
